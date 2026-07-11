@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Ghule | AWS DevOps Intern Assignment</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #232526, #414345);
+      color: #f2f2f2;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 40px 50px;
+      max-width: 600px;
+      width: 100%;
+      backdrop-filter: blur(6px);
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 5px;
+      color: #ff9900; /* AWS orange */
+    }
+    h2 {
+      font-weight: 400;
+      font-size: 1rem;
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+    .details p {
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+    .label {
+      color: #ff9900;
+      font-weight: 600;
+      display: inline-block;
+      width: 120px;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 6px 14px;
+      background: #ff9900;
+      color: #1a1a1a;
+      font-weight: 600;
+      border-radius: 20px;
+      font-size: 0.85rem;
+    }
+    footer {
+      margin-top: 25px;
+      font-size: 0.8rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Aditya Ghule</h1>
+    <h2>AWS DevOps Engineer Intern &mdash; Assignment Deployment</h2>
+    <div class="details">
+      <p><span class="label">Branch:</span> Computer Engineering</p>
+      <p><span class="label">Task:</span> Deploy a static website on AWS EC2 using Nginx</p>
+      <p><span class="label">Instance:</span> Ubuntu (EC2, t2.micro)</p>
+      <p><span class="label">Web Server:</span> Nginx</p>
+    </div>
+    <span class="badge">Deployed via EC2 + Nginx</span>
+    <footer>Served from /var/www/html on an AWS EC2 Ubuntu instance.</footer>
+  </div>
+</body>
+</html>
